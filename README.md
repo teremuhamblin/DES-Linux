@@ -12,6 +12,9 @@
 
 **Une architecture distribuée pour Android, DEX, Linux, les opérations système et le cloud.**
 
+---
+---
+
 [![Project Status](https://img.shields.io/badge/status-active%20development-8A2BE2?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/teremuhamblin/DES-Linux)
 [![Version](https://img.shields.io/badge/version-v8.0-111827?style=for-the-badge&logo=github&logoColor=white)](docs/CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Android%20%7C%20DEX-3776AB?style=for-the-badge&logo=linux&logoColor=white)](docs/ARCHITECTURE.md)
