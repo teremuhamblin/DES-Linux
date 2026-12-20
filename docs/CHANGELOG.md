@@ -1,45 +1,13 @@
-# 🟣⚛️ CHANGELOG — DES+Linux v8.0
-### Hyper‑Quantum Distributed OPS Suite
+# Historique — DES+Linux
 
-## 🚀 v8.0 — Hyper‑Quantum Distributed OPS Suite
-- [x] Ajout de l’architecture distribuée **OPS Mesh**
-- [x] Intégration du moteur **Quantum‑Lite Neural Engine**
-- [x] Synchronisation cloud **multi‑zones AES‑256**
-- [x] Monitoring distribué **OPS‑Mesh Live**
-- [x] Automatisation avancée **Hyper‑OPS Engine**
-- [x] Nouvelle structure v8.0 (mesh/, cloud/, modules/)
-- [x] Documentation Quantum‑Era (ARCHITECTURE, SECURITY, OPS_MESH)
-- [x] Optimisation DEX Enterprise‑Quantum Desktop
-- [x] Renforcement de la sécurité (Enterprise‑Safe)
-- [x] Support multi‑nœuds & haute disponibilité
+Ce journal résume les versions et objectifs documentés. Les éléments de vision ne constituent pas une preuve d’implémentation ou de disponibilité.
 
-## 📌 v7.0 — Neural Tactical Intelligence Edition
-- Ajout du moteur Neural‑OPS v1
-- Monitoring intelligent
-- Premiers modules adaptatifs
+## v8.0 — Hyper-Quantum Distributed OPS Suite
 
-## 📌 v6.0 — Enterprise Tactical Cloud Edition
-- Cloud Secure Sync
-- OPS‑Cloud Automation
-- Architecture entreprise
+- Publication de la vision d’architecture Android, DEX, Linux, OPS, Cloud et Mesh.
+- Documentation des concepts Quantum-Lite, OPS Mesh et synchronisation cloud.
+- Les dossiers de composants restent des espaces réservés ; aucun module ou service exécutable n’est livré dans le dépôt.
 
-## 📌 v5.0 — Quantum‑Era Neural OPS Edition
-- Quantum‑Lite Engine (prototype)
-- Modules OPS optimisés
+## Versions antérieures
 
-## 📌 v4.0 — Military OPS Edition
-- OPS Tactical Core
-- Monitoring tactique
-- Sécurité renforcée
-
-## 📌 v3.0 — Cloud & Distributed Engineering Edition
-- Synchronisation cloud
-- Modules distribués
-
-## 📌 v2.0 — Full System Engineering Suite
-- Architecture multi‑couches
-- Modules système avancés
-
-## 📌 v1.0 — Base Edition
-- Structure initiale
-- Environnement Android → DEX → Linux
+Les versions v1.0 à v7.0 sont mentionnées dans l’historique initial du projet, mais leurs changements détaillés ne sont pas documentés dans le dépôt actuel.

@@ -1,11 +1,5 @@
-###### ~/tests/README.md >> markdown 
-# test/
-- DES+Linux
+# Tests — chemin historique
 
-### ✔️ Contenu
-- [x] Scripts de test
-- [x] Vérifications système
-- [x] Validation Linux/DEX
+Ce répertoire conserve la documentation de test historique. Il ne contient actuellement pas de scripts de test.
 
-### 🎯 Objectif
-Assurer la stabilité et la cohérence de l’environnement DES+Linux.
+Les espaces réservés prévus pour les tests OPS, Cloud et Mesh se trouvent dans [`test/`](../test/README.md), conformément à la structure de référence du projet.
