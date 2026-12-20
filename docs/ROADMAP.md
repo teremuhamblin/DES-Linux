@@ -5,6 +5,8 @@
 Créer une suite d’ingénierie système **distribuée**, **cloud‑ready**, **neuronale**,  
 capable d’opérer sur Android → DEX → Linux → OPS → Cloud → Mesh.
 
+Les phases ci-dessous sont des objectifs prévisionnels, pas des fonctionnalités déjà livrées. Le dépôt contient actuellement la documentation et des espaces réservés.
+
 ---
 
 ## 🛣️ Phase 1 — Stabilisation Quantum‑OPS (v8.1)

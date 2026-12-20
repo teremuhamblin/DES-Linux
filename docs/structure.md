@@ -1,169 +1,79 @@
-###### ~/docs/structure.md >> markdown
-# 📦 DES+Linux
-- **Version 8.0**
+# Structure du dépôt DES+Linux
 
-### Structure du projet
+Cette arborescence décrit le dépôt Git, en cohérence avec la section « Arborescence » du [README principal](../README.md). Les répertoires contenant uniquement un `.gitkeep` sont des espaces réservés : ils ne représentent pas des fonctionnalités déjà implémentées.
+
 ```text
 DES-Linux/
-│
-├── README.md
-│
 ├── .github/
 │   ├── workflows/
+│   │   └── README.md
 │   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   └── feature_request.md
 │   ├── PULL_REQUEST_TEMPLATE/
+│   │   └── pull_request_template.md
+│   ├── CODEOFCONDUCT.md
+│   ├── CODEOWNERS
+│   ├── CONTRIBUTING.md
+│   ├── README.md
+│   ├── SECURITY.md
+│   └── SUPPORT.md
+├── assets/
+│   ├── banners/.gitkeep
+│   ├── diagrams/.gitkeep
+│   ├── icons/.gitkeep
 │   └── README.md
-│
+├── cloud/
+│   ├── pipelines/.gitkeep
+│   ├── profiles/.gitkeep
+│   ├── sync/.gitkeep
+│   └── README.md
 ├── docs/
 │   ├── ARCHITECTURE.md
-│   ├── SECURITY.md
+│   ├── CHANGELOG.md
 │   ├── CLOUD.md
 │   ├── OPS_MESH.md
-│   └── README.md
-│
-├── assets/
-│   ├── icons/
-│   ├── diagrams/
-│   ├── banners/
-│   └── README.md
-│
-├── modules/
-│   ├── ops-core/
-│   ├── ops-mesh/
-│   ├── quantum-lite/
-│   ├── cloud-sync/
-│   └── README.md
-│
-├── ops/
-│   ├── monitor/
-│   ├── logs/
-│   ├── diagnostics/
-│   └── README.md
-│
-├── cloud/
-│   ├── sync/
-│   ├── profiles/
-│   ├── pipelines/
-│   └── README.md
-│
+│   ├── README.md
+│   ├── ROADMAP.md
+│   ├── SECURITY.md
+│   ├── architecture.md
+│   └── structure.md
 ├── mesh/
-│   ├── nodes/
-│   ├── distributed-ops/
-│   ├── supervisor/
+│   ├── distributed-ops/.gitkeep
+│   ├── nodes/.gitkeep
+│   ├── supervisor/.gitkeep
 │   └── README.md
-│
-└── test/
-    ├── ops-tests/
-    ├── cloud-tests/
-    ├── mesh-tests/
-    └── README.md
+├── modules/
+│   ├── cloud-sync/.gitkeep
+│   ├── ops-core/.gitkeep
+│   ├── ops-mesh/.gitkeep
+│   ├── quantum-lite/.gitkeep
+│   └── README.md
+├── ops/
+│   ├── diagnostics/.gitkeep
+│   ├── logs/.gitkeep
+│   ├── monitor/.gitkeep
+│   └── README.md
+├── test/
+│   ├── cloud-tests/.gitkeep
+│   ├── mesh-tests/.gitkeep
+│   ├── ops-tests/.gitkeep
+│   └── README.md
+├── tests/
+│   └── README.md
+└── README.md
 ```
 
----
+## Rôle des répertoires
 
-### 🧩 Descriptions stylées de chaque dossier
+- **`.github/`** — consignes de contribution, sécurité et modèles GitHub. Aucun workflow d’intégration continue n’est défini pour le moment.
+- **`assets/`** — emplacements réservés aux icônes, schémas et bannières du projet.
+- **`cloud/`** — emplacements réservés à la synchronisation, aux profils et aux pipelines cloud.
+- **`docs/`** — documentation de référence : architecture, sécurité, cloud, mesh, structure et historique.
+- **`mesh/`** — emplacements réservés aux nœuds, aux opérations distribuées et à la supervision.
+- **`modules/`** — emplacements réservés aux modules OPS-Core, OPS-Mesh, Quantum-Lite et Cloud-Sync.
+- **`ops/`** — emplacements réservés au monitoring, aux journaux et aux diagnostics.
+- **`test/`** — emplacements réservés aux scénarios de tests OPS, Cloud et Mesh.
+- **`tests/`** — documentation de test déjà présente dans le dépôt ; conservée pour compatibilité.
 
-<div align="center">
-
-🛠️ .github/
-</div>
-
-<div align="left">
-
-Infrastructure Quantum‑OPS pour GitHub.  
-Contient workflows, templates, automatisation entreprise.
-
-</div>
-
----
-
-<div align="center">
-
-📚 docs/
-</div>
-
-<div align="left">
-
-Documentation Hyper‑Quantum : architecture, sécurité, cloud, mesh distribué.
-
-</div>
-
----
-
-<div align="center">
-
-🎨 assets/
-</div>
-
-<div align="left">
-
-Icônes, schémas tactiques, visuels Quantum‑Era.
-
-</div>
-
----
-
-<div align="center">
-
-⚙️ modules/
-</div>
-
-<div align="left">
-
-Modules d’ingénierie système : OPS‑Core, OPS‑Mesh, Quantum‑Lite, Cloud‑Sync.
-
-</div>
-
----
-
-<div align="center">
-
-🛰️ ops/
-</div>
-
-<div align="left">
-
-Centre tactique : monitoring, logs, diagnostics.
-
-</div>
-
----
-
-<div align="center">
-
-☁️ cloud/
-</div>
-
-<div align="left">
-
-Synchronisation sécurisée, pipelines CI/CD distribués, profils cloud.
-
-</div>
-
----
-
-<div align="center">
-
-🕸️ mesh/
-</div>
-
-<div align="left">
-
-OPS distribués, nœuds tactiques, supervision multi‑points.
-
-</div>
-
----
-
-<div align="center">
-
-🧪 test/
-</div>
-
-<div align="left">
-
-Tests OPS, Cloud, Mesh, QA Quantum‑Era.
-
-</div>
-
----
+Les dossiers réservés seront peuplés au fur et à mesure que les composants et tests correspondants seront ajoutés.
