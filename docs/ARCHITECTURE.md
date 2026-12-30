@@ -1,4 +1,4 @@
-# Architecture — DES+Linux v8.0
+# Architecture — DES+Linux v8.1.0
 
 DES+Linux vise à réunir des outils et services autour d’un environnement Android, DEX et Linux, avec des opérations distribuées et une intégration cloud. Cette page décrit une architecture cible : elle ne signifie pas que les couches ou fonctions listées sont déjà livrées.
 

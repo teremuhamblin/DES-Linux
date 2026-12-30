@@ -2,7 +2,7 @@
 
 Ce journal résume les versions et objectifs documentés. Les éléments de vision ne constituent pas une preuve d’implémentation ou de disponibilité.
 
-## v8.0 — Hyper-Quantum Distributed OPS Suite
+## v8.1.0 — Hyper-Quantum Distributed OPS Suite
 
 - Publication de la vision d’architecture Android, DEX, Linux, OPS, Cloud et Mesh.
 - Documentation des concepts Quantum-Lite, OPS Mesh et synchronisation cloud.

@@ -6,7 +6,7 @@
 
 <div align="left">
 
-# <kbd>DES+Linux</kbd> 🐧 <sup>v8.0</sup>
+# <kbd>DES+Linux</kbd> 🐧 <sup>v8.1.0</sup>
 
 ## <span style="font-family:Georgia,serif">Hyper-Quantum Distributed OPS Suite</span>
 
@@ -16,10 +16,10 @@
 ---
 
 [![Project Status](https://img.shields.io/badge/status-active%20development-8A2BE2?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/teremuhamblin/DES-Linux)
-[![Version](https://img.shields.io/badge/version-v8.0-111827?style=for-the-badge&logo=github&logoColor=white)](docs/CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v8.1.0-111827?style=for-the-badge&logo=github&logoColor=white)](docs/CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Android%20%7C%20DEX-3776AB?style=for-the-badge&logo=linux&logoColor=white)](docs/ARCHITECTURE.md)
 [![Documentation](https://img.shields.io/badge/docs-technical-0A84FF?style=for-the-badge&logo=readthedocs&logoColor=white)](docs/README.md)
-[![License](https://img.shields.io/badge/license-to%20be%20defined-6B7280?style=for-the-badge&logo=open-source-initiative&logoColor=white)](#-gouvernance-et-contributions)
+[![License](https://img.shields.io/badge/license-MPL--2.0-6B7280?style=for-the-badge&logo=open-source-initiative&logoColor=white)](#-gouvernance-et-contributions)
 
 [![Stars](https://img.shields.io/github/stars/teremuhamblin/DES-Linux?style=for-the-badge&logo=github&label=stars)](https://github.com/teremuhamblin/DES-Linux/stargazers)
 [![Forks](https://img.shields.io/github/forks/teremuhamblin/DES-Linux?style=for-the-badge&logo=github&label=forks)](https://github.com/teremuhamblin/DES-Linux/forks)
@@ -28,6 +28,9 @@
 [![Repo size](https://img.shields.io/github/repo-size/teremuhamblin/DES-Linux?style=for-the-badge&logo=github&logoColor=white&label=size)](https://github.com/teremuhamblin/DES-Linux)
 
 </div>
+
+![DES+Linux](assets/banner.svg)
+
 
 > [!IMPORTANT]
 > **Statut du dépôt :** DES+Linux est principalement en phase de conception documentaire. Les dossiers `modules/`, `ops/`, `cloud`, `mesh/` et `test/` sont des espaces réservés. Une mention dans cette page décrit une cible d'architecture, pas une fonctionnalité livrée.
@@ -185,7 +188,7 @@ Le détail complet reste disponible dans [Structure du dépôt](docs/structure.m
 %%{init: {'theme':'base','themeVariables': {'primaryColor':'#0F172A','primaryTextColor':'#F8FAFC','lineColor':'#64748B','fontFamily':'IBM Plex Sans, Segoe UI, sans-serif'}}}%%
 timeline
     title Progression documentée de DES+Linux
-    v8.0 : Vision architecture
+    v8.1.0 : Vision architecture
          : Documentation centrale
          : Dossiers de modules réservés
     Prochaine étape : Définir les responsabilités exécutables
@@ -258,7 +261,7 @@ Pour une lecture professionnelle dans les navigateurs, les éditeurs Markdown et
 
 ## 🧾 Historique
 
-La version documentée est **DES+Linux v8.0 — Hyper-Quantum Distributed OPS Suite**.
+La version documentée est **DES+Linux v8.1.0 — Hyper-Quantum Distributed OPS Suite**.
 
 Les changements détaillés sont conservés dans [docs/CHANGELOG.md](docs/CHANGELOG.md).
 
