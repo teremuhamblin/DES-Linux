@@ -270,3 +270,13 @@ Les changements détaillés sont conservés dans [docs/CHANGELOG.md](docs/CHANGE
 [![Return to top](https://img.shields.io/badge/⬆_Retour_en_haut-111827?style=flat-square)](#deslinux-️-v80)
 
 </div>
+
+## 🧭 De la conception à l'implémentation
+
+Un composant décrit dans ce dépôt ne passe au statut « implémenté » que lorsque trois conditions sont réunies :
+
+1. Une décision d'architecture (ADR) qui fixe l'interface, les invariants et les modes de défaillance acceptés.
+2. Un prototype exécutable dans le dépôt, avec ses dépendances épinglées et une commande de lancement documentée.
+3. Des tests automatisés en CI couvrant le chemin nominal et au moins un cas d'erreur, sans accès réseau externe.
+
+Tant qu'une condition manque, la documentation doit continuer à présenter le composant comme une cible d'architecture.
